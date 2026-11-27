@@ -19,9 +19,8 @@ Repositório com as entregas das atividades da disciplina. As atividades pós-au
 │   ├── README.md                  ← atividade da Unidade I (análise do caso)
 │   └── revisao-50-questoes.md     ← revisão da unidade, respondida e justificada
 └── unidade-4-projeto-integrador/
-    ├── README.md                  ← proposta completa do Projeto Integrador
-    ├── politicas/                 ← políticas da organização (teletrabalho, comunicação, segurança, LGPD, backup)
-    ├── diagrama/                  ← diagrama da solução (SVG, PNG e fonte Mermaid)
+    ├── README.md                  ← proposta completa do Projeto Integrador (inclui as políticas)
+    ├── diagrama/                  ← diagrama da solução (SVG e PNG)
     ├── apresentacao/              ← slides da apresentação final (PPTX e PDF)
     └── questoes/                  ← 50 questões das Unidades IV, V e VI, respondidas e justificadas
 ```

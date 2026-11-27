@@ -62,7 +62,7 @@ As respostas foram conferidas com o gabarito do material. Nas questões da Unida
 | 41 | **B** | A primeira etapa é levantar necessidades e requisitos da organização; comprar ou escolher ferramentas antes disso é decidir no escuro. | [Levantamento de necessidades](../README.md#3-levantamento-de-necessidades) |
 | 42 | **C** | Perfis de usuários consideram funções, tarefas, necessidades e condições de acesso. | [Usuários e perfis de acesso](../README.md#4-usuários-e-perfis-de-acesso) |
 | 43 | **A** | A plataforma é escolhida por compatibilidade, segurança, recursos, custos e necessidades dos usuários, não por popularidade. | [Ferramentas](../README.md#7-ferramentas) |
-| 44 | **D** | A política de comunicação define canais, tempos de resposta, reuniões e registro de decisões. | [Política de comunicação](../politicas/politica-de-comunicacao.md) |
+| 44 | **D** | A política de comunicação define canais, tempos de resposta, reuniões e registro de decisões. | [Política de comunicação](../README.md#82-política-de-comunicação) |
 | 45 | **E** | O diagrama precisa mostrar componentes, conexões, fluxos de acesso e controles de segurança. | [Diagrama da solução](../README.md#13-diagrama-da-solução) |
 | 46 | **B** | Acessibilidade entra como requisito desde o início e é validada durante o desenvolvimento, não só no lançamento. | [Acessibilidade](../README.md#10-acessibilidade) |
 | 47 | **C** | A estimativa inclui licenças, infraestrutura, implantação, manutenção e suporte. | [Custos e viabilidade](../README.md#14-custos-e-viabilidade) |
