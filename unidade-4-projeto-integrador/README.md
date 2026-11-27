@@ -525,21 +525,21 @@ gantt
   dateFormat YYYY-MM-DD
   axisFormat %d/%m
   section Preparação
-  Mobilização, comunicação e detalhamento      :a1, 2027-01-04, 2w
+  Mobilização, comunicação e detalhamento      :a1, 2027-01-04, 14d
   section Fundação
-  Entra ID, MFA, Acesso Condicional, Intune     :a2, after a1, 4w
-  Firewall, segundo link e VLANs                :a3, after a1, 4w
+  Entra ID, MFA, Acesso Condicional, Intune     :a2, after a1, 28d
+  Firewall, segundo link e VLANs                :a3, after a1, 28d
   section Migração
-  E-mail, arquivos, Teams e Planner             :a4, after a2, 4w
-  Políticas publicadas e aditivos assinados     :a5, after a2, 4w
+  E-mail, arquivos, Teams e Planner             :a4, after a2, 28d
+  Políticas publicadas e aditivos assinados     :a5, after a2, 28d
   section Piloto
-  Piloto com rateio e 2 atendentes + teste SUS  :a6, 2027-03-01, 4w
+  Piloto com rateio e 2 atendentes + teste SUS  :a6, 2027-03-01, 28d
   section Atendimento e campo
-  Plataforma omnichannel, WhatsApp e PABX       :a7, 2027-03-15, 6w
-  App de OS (Power Apps) e Zero Trust para ERP  :a8, 2027-03-15, 6w
+  Plataforma omnichannel, WhatsApp e PABX       :a7, 2027-03-15, 42d
+  App de OS (Power Apps) e Zero Trust para ERP  :a8, 2027-03-15, 42d
   section Expansão
-  Ondas por área e posições compartilhadas      :a9, 2027-04-12, 6w
-  Teste de restauração e simulação de incidente :a10, 2027-05-10, 2w
+  Ondas por área e posições compartilhadas      :a9, 2027-04-12, 42d
+  Teste de restauração e simulação de incidente :a10, 2027-05-10, 14d
 ```
 
 | Fase | Semanas | Entregas | Critério de saída |
